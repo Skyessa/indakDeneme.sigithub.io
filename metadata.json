@@ -1,0 +1,7 @@
+{
+  "name": "Afet Yardım Pro",
+  "description": "Emergency assistance application with location sharing, educational resources, and AI psychosocial support.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
